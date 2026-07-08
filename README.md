@@ -37,7 +37,7 @@ Contributing
 
 Feel free to fork this repo and submit pull requests if you’d like to improve UI/UX or add new features.
 
-💙 Developer
-
+💙 Developers
+Kanumolu Supriya
 Kusuma Saisri Kambala
 🔗 GitHub: https://github.com/kusumakambala7
